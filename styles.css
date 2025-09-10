@@ -1,0 +1,211 @@
+/* Reset */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Hero Slider */
+.hero {
+  position: relative;
+}
+
+.hero .carousel-item img {
+  height: 100vh; /* Full screen */
+  object-fit: cover;
+}
+
+/* Overlay فوق السلايدر */
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100vh;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  max-width: 700px;
+}
+
+/* Search box */
+.search-box {
+  display: flex;
+  margin-top: 20px;
+  background: #fff;
+  border-radius: 30px;
+  overflow: hidden;
+  width: 400px;
+  max-width: 90%;
+}
+
+.search-box input {
+  border: none;
+  padding: 10px 15px;
+  flex: 1;
+  outline: none;
+}
+
+.search-box button {
+  border: none;
+  background: #198754;
+  color: white;
+  padding: 0 20px;
+  font-weight: 500;
+}
+
+
+/* Cards */
+
+.services {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 20px;
+  padding: 50px 10%;
+  background: #f8f9fa;
+}
+.carousel-indicators [data-bs-target] {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background-color: #333;
+      }
+.service-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  text-align: center;
+  padding: 30px 20px;
+  flex: 1;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.service-card .icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+  color: #0d6efd;
+}
+
+.service-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.service-card a {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: bold;
+  color: #0d6efd;
+  border-bottom: 2px solid #0d6efd;
+  transition: 0.2s;
+}
+
+.service-card a:hover {
+  color: #0a58ca;
+  border-color: #0a58ca;
+}
+:root {
+  --brand:#0ea5e9;
+  --brand-600:#0284c7;
+}
+
+.section-title {
+  font-weight:800;
+  letter-spacing:.2px;
+}
+
+.subtle {
+  color:#64748b;
+}
+
+.avatar {
+  width:56px;
+  height:56px;
+  object-fit:cover;
+  border-radius:50%;
+}
+
+.rating i {
+  font-size:.9rem;
+  color:#f59e0b;
+}
+
+.card-testimonial {
+  border:1px solid #e2e8f0;
+  border-radius:1rem;
+  box-shadow:0 8px 16px rgba(2,6,23,.04);
+}
+
+.bullet i {
+  font-size:1.1rem;
+  color:var(--brand);
+}
+
+.hero-img {
+  border-radius:1rem;
+  width:100%;
+  height:auto;
+  box-shadow:0 20px 40px rgba(2,6,23,.15);
+}
+
+.stat {
+  font-weight:800;
+  font-size:1.6rem;
+}
+
+.cta {
+  background:linear-gradient(135deg,var(--brand),var(--brand-600));
+  color:#fff;
+  border-radius:1.25rem;
+}
+
+.pill {
+  background:#e2f2fb;
+  color:#0369a1;
+  border:none;
+}
+.agent-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #f1f5f9;
+  box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}
+
+.agent-card a {
+  color: #0ea5e9;
+  transition: color 0.3s;
+}
+
+.agent-card a:hover {
+  color: #0369a1;
+}
+
+.footer a {
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #0ea5e9;
+}
